@@ -1,20 +1,20 @@
 {
-  "name": "robotspy",
-  "package": "robotspy",
-  "version": "1.0.0",
-  "title": "مكتبة robotspy — مكتبة robots للغة APL للغة APL",
-  "description": "مكتبة robots للغة APL. كلمات عربية للغة APL تلف حزمة robots.",
-  "entry": "robotspy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "robotspy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "robotspy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-robotspy"
+ "name": "robotspy",
+ "package": "robotspy",
+ "version": "1.0.0",
+ "title": "مكتبة robotspy للغة APL",
+ "description": "مكتبة robots للغة APL. كلمات عربية للغة APL تلف حزمة robots.",
+ "entry": "robotspy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "robotspy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "robotspy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-robotspy"
 }
