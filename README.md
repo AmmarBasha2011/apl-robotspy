@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة robotspy للغة APL
 
 مكتبة robots للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `robots`.
